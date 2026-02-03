@@ -1,0 +1,74 @@
+body {
+  background: linear-gradient(135deg, #e3f2fd 0%, #fce4ec 100%);
+  min-height: 100vh;
+  font-family: 'Roboto', sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100vw;
+  padding: 0;
+  margin: 0;
+}
+
+.login-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100vw;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card, .MuiPaper-root {
+  border-radius: 18px !important;
+  box-shadow: 0 4px 24px 0 rgba(30, 136, 229, 0.08) !important;
+}
+
+.MuiButton-containedPrimary {
+  background: linear-gradient(90deg, #1976d2 0%, #dc004e 100%);
+  color: #fff;
+  font-weight: bold;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(25, 118, 210, 0.15);
+  transition: background 0.3s;
+}
+
+.MuiButton-containedPrimary:hover {
+  background: linear-gradient(90deg, #1565c0 0%, #ad1457 100%);
+}
+
+.MuiAppBar-root {
+  background: linear-gradient(90deg, #1976d2 0%, #dc004e 100%) !important;
+}
+
+.read-the-docs {
+  color: #888;
+}
